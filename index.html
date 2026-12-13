@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roemah Senja — Katalog &amp; Formulir Pemesanan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-text">
+          <span class="brand-title">Roemah Senja</span>
+          <span class="brand-loc">Kemang Timur, Jakarta Selatan</span>
+        </div>
+      </div>
+
+      <div class="header-meta">
+        <span class="hours-pill">
+          <span class="hours-dot" aria-hidden="true"></span>
+          Buka • 07.00 – 20.00 WIB
+        </span>
+        <button type="button" id="theme-toggle" class="theme-btn" aria-label="Ganti tema tampilan">
+          <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+          <span id="theme-label">Hangat Gelap</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-banner" aria-labelledby="page-heading">
+      <div>
+        <span class="hero-kicker">Katalog Harian &amp; Pemesanan</span>
+        <h1 id="page-heading">Seduhan kopi aren dan roti panggang rumahan.</h1>
+      </div>
+      <div>
+        <p class="hero-copy">
+          Dipanggang setiap pagi dalam jumlah terbatas tanpa bahan pengawet.
+          Pilih menu dari daftar di bawah atau langsung isi formulir pemesanan.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#order-section" class="hero-jump-btn">Buat Pesanan Sekarang</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="layout-grid">
+      <!-- Katalog Menu -->
+      <section class="section-card" aria-labelledby="catalog-heading">
+        <div class="section-head">
+          <h2 id="catalog-heading">Daftar Menu</h2>
+          <span class="section-note">Harga sudah termasuk kemasan</span>
+        </div>
+
+        <div class="category-tabs" role="tablist" aria-label="Kategori menu">
+          <button type="button" class="tab-btn is-active" data-filter="all">Semua Menu</button>
+          <button type="button" class="tab-btn" data-filter="minuman">Minuman</button>
+          <button type="button" class="tab-btn" data-filter="roti">Roti &amp; Kue</button>
+          <button type="button" class="tab-btn" data-filter="paket">Paket Hemat</button>
+        </div>
+
+        <div class="catalog-list">
+          <article class="catalog-item" data-category="minuman" data-product="Kopi Susu Senja (1 Liter)">
+            <div class="item-info">
+              <span class="cat-badge is-minuman">Minuman</span>
+              <h3>Kopi Susu Senja (1 Liter)</h3>
+              <p>Espresso house blend, susu segar pasteurisasi, dan gula aren organik.</p>
+            </div>
+            <div class="item-meta">
+              <span class="item-price">Rp75.000</span>
+              <button type="button" class="btn-pick">Pilih</button>
+            </div>
+          </article>
+
+          <article class="catalog-item" data-category="roti" data-product="Roti Sobek Cokelat Keju">
+            <div class="item-info">
+              <span class="cat-badge is-roti">Roti &amp; Kue</span>
+              <h3>Roti Sobek Cokelat Keju</h3>
+              <p>Adonan brioche lembut dengan isian cokelat hitam dan keju cheddar parut.</p>
+            </div>
+            <div class="item-meta">
+              <span class="item-price">Rp45.000</span>
+              <button type="button" class="btn-pick">Pilih</button>
+            </div>
+          </article>
+
+          <article class="catalog-item" data-category="roti" data-product="Bolu Kukus Pandan Klasik">
+            <div class="item-info">
+              <span class="cat-badge is-roti">Roti &amp; Kue</span>
+              <h3>Bolu Kukus Pandan Klasik</h3>
+              <p>Sari daun pandan suji asli dengan taburan keju parut di bagian atas.</p>
+            </div>
+            <div class="item-meta">
+              <span class="item-price">Rp55.000</span>
+              <button type="button" class="btn-pick">Pilih</button>
+            </div>
+          </article>
+
+          <article class="catalog-item" data-category="paket" data-product="Paket Jamuan Pagi">
+            <div class="item-info">
+              <span class="cat-badge is-paket">Paket Hemat</span>
+              <h3>Paket Jamuan Pagi</h3>
+              <p>1 botol Kopi Susu Senja (1 Liter) dan 1 kotak Roti Sobek Cokelat Keju.</p>
+            </div>
+            <div class="item-meta">
+              <span class="item-price">Rp110.000</span>
+              <button type="button" class="btn-pick">Pilih</button>
+            </div>
+          </article>
+        </div>
+
+        <aside class="store-info-box">
+          <div><strong>Pengiriman Hari yang Sama:</strong> Pesanan masuk sebelum pukul 15.00 WIB dikirim pada hari yang sama melalui kurir instan.</div>
+          <div><strong>Lokasi Dapur:</strong> Jl. Kemang Timur No. 18, Jakarta Selatan.</div>
+        </aside>
+      </section>
+
+      <!-- Formulir Pemesanan -->
+      <section id="order-section" class="section-card form-panel" aria-labelledby="form-heading">
+        <div class="section-head">
+          <h2 id="form-heading">Formulir Pemesanan</h2>
+          <span class="section-note">Tanda <span class="required-mark">*</span> wajib diisi</span>
+        </div>
+
+        <div id="form-alert" class="form-alert" role="alert" aria-live="polite" hidden></div>
+
+        <!-- novalidate digunakan agar seluruh validasi dijalankan penuh oleh JavaScript -->
+        <form id="order-form" novalidate>
+          <div class="field">
+            <div class="field-head">
+              <label for="nama">Nama Lengkap <span class="required-mark">*</span></label>
+              <span class="field-helper">Min. 3 huruf, tanpa angka</span>
+            </div>
+            <input
+              type="text"
+              id="nama"
+              name="nama"
+              class="input-control"
+              placeholder="Contoh: Siti Rahmawati"
+              autocomplete="name"
+            />
+            <small class="error-text" id="error-nama"></small>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <div class="field-head">
+                <label for="telepon">Nomor Telepon / WA <span class="required-mark">*</span></label>
+              </div>
+              <input
+                type="tel"
+                id="telepon"
+                name="telepon"
+                class="input-control"
+                placeholder="0812-3456-7890"
+                autocomplete="tel"
+              />
+              <small class="error-text" id="error-telepon"></small>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <label for="email">Alamat Email <span class="required-mark">*</span></label>
+              </div>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="input-control"
+                placeholder="siti@email.com"
+                autocomplete="email"
+              />
+              <small class="error-text" id="error-email"></small>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <div class="field-head">
+                <label for="produk">Pilihan Menu / Keperluan <span class="required-mark">*</span></label>
+              </div>
+              <select id="produk" name="produk" class="input-control">
+                <option value="">-- Pilih menu --</option>
+                <option value="Kopi Susu Senja (1 Liter)">Kopi Susu Senja (1 Liter) — Rp75.000</option>
+                <option value="Roti Sobek Cokelat Keju">Roti Sobek Cokelat Keju — Rp45.000</option>
+                <option value="Bolu Kukus Pandan Klasik">Bolu Kukus Pandan Klasik — Rp55.000</option>
+                <option value="Paket Jamuan Pagi">Paket Jamuan Pagi — Rp110.000</option>
+                <option value="Pesanan Khusus / Pertanyaan">Pesanan Khusus / Pertanyaan</option>
+              </select>
+              <small class="error-text" id="error-produk"></small>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <label for="jumlah">Jumlah <span class="required-mark">*</span></label>
+                <span class="field-helper">1 – 100</span>
+              </div>
+              <input
+                type="number"
+                id="jumlah"
+                name="jumlah"
+                class="input-control"
+                min="1"
+                max="100"
+                value="1"
+              />
+              <small class="error-text" id="error-jumlah"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <div class="field-head">
+              <label for="pesan">Alamat Pengiriman / Catatan <span class="required-mark">*</span></label>
+              <span class="field-helper" id="pesan-counter">0 / min. 10 karakter</span>
+            </div>
+            <textarea
+              id="pesan"
+              name="pesan"
+              class="input-control"
+              rows="3"
+              placeholder="Tuliskan alamat pengiriman lengkap atau catatan khusus pesanan..."
+            ></textarea>
+            <small class="error-text" id="error-pesan"></small>
+          </div>
+
+          <div class="subtotal-row">
+            <div>
+              <div class="subtotal-caption">Estimasi Subtotal</div>
+              <div class="field-helper" id="estimator-detail">Pilih menu untuk menghitung subtotal</div>
+            </div>
+            <div class="subtotal-amount" id="estimator-total">Rp0</div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-submit">Kirim Pesanan</button>
+            <button type="reset" id="btn-reset" class="btn btn-reset">Bersihkan</button>
+          </div>
+        </form>
+
+        <div id="order-summary" class="receipt-card" hidden>
+          <div class="receipt-head">
+            <h3>Ringkasan Pesanan</h3>
+            <span class="receipt-code" id="summary-order-id">Terkonfirmasi</span>
+          </div>
+          <div id="summary-content"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>Roemah Senja — Kopi &amp; Roti Rumahan</span>
+    <span>Jl. Kemang Timur No. 18, Jakarta Selatan</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
